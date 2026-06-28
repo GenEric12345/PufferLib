@@ -489,7 +489,7 @@ def eval(env_name, args=None, load_path=None):
         print(f'Loaded weights from {load_path}')
 
     while True:
-        backend.render(pufferl, 0)
+        #backend.render(pufferl, 0)
         backend.rollouts(pufferl)
 
     backend.close(pufferl)
